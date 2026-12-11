@@ -8,9 +8,10 @@ more badge mints and more daily check-ins. This program writes that sentence to
 import os
 
 SENTENCE = (
-    "Make the check-in the mint and the mint a recruiter: each daily check-in "
-    "auto-mints a streak badge (7/30/100 days), and every minted badge carries "
-    "a one-tap link that starts the viewer's own check-in streak."
+    "Move the badge mint inside the daily check-in: one tap checks in and "
+    "mints, and the minted badge carries a one-tap link that starts a "
+    "friend's own check-in streak, so every check-in mints a badge and "
+    "recruits the next."
 )
 
 
